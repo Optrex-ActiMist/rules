@@ -276,6 +276,9 @@ IP-CIDR,64.23.132.171/32,no-resolve
 IP-ASN,14061,no-resolve
 IP-ASN,20473,no-resolve
 
+# Plaud
+DOMAIN-SUFFIX,plaud.ai
+
 # > 机构 
 DOMAIN-SUFFIX,nih.gov
 DOMAIN-SUFFIX,fda.gov
