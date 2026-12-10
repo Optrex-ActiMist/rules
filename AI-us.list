@@ -225,8 +225,9 @@ DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,muse.ai
 
-# Crunchbase
-DOMAIN-SUFFIX,crunchbase.com
+# huggingface
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,huggingface.co
 
 # > Microsoft Copilot
 DOMAIN,api.msn.com
