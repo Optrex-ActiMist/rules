@@ -228,6 +228,7 @@ DOMAIN-SUFFIX,muse.ai
 # huggingface
 DOMAIN-SUFFIX,hf.co
 DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,lmstudio.ai
 
 # > Microsoft Copilot
 DOMAIN,api.msn.com
