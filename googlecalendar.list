@@ -1,0 +1,2 @@
+# 谷歌日历，必须走TCP，不能走UDP
+DOMAIN-SUFFIX,calendar.google.com
