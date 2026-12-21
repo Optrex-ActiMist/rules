@@ -1,4 +1,5 @@
-# huggingface
+# huggingface, 用来下载大模型
+
 DOMAIN-SUFFIX,hf.co
 DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,lmstudio.ai
