@@ -1,0 +1,2 @@
+# 谷歌日历必须走TCP，不能走UDP。否则会造成UDP嵌套，无限循环重试，浪费流量
+DOMAIN-SUFFIX,calendar.google.com
