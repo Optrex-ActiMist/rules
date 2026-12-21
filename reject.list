@@ -1,5 +1,8 @@
 DOMAIN-SUFFIX,play.googleapis.com
-IP-CIDR6,2607:6bc0::/48,REJECT,no-resolve
-IP-CIDR6,2607:6bc0:11::/48,REJECT,no-resolve
+IP-CIDR6,2607:6bc0::/48,no-resolve
+IP-CIDR6,2607:6bc0:11::/48,no-resolve
 IP-CIDR,160.79.104.0/21,no-resolve
 IP-ASN,399358,no-resolve
+
+# 强制谷歌 calendar 走 TCP
+AND,((PROTOCOL,UDP),(DST-PORT,443),(DOMAIN,calendar.google.com))
