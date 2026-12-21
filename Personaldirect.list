@@ -3,9 +3,9 @@ DOMAIN-SUFFIX,writingpad.xyz
 
 # >> Tailscale
 DOMAIN-SUFFIX,ts.net
-IP-CIDR,100.64.0.0/10
-DST-PORT,22
-DST-PORT,65333
+IP-CIDR,100.64.0.0/10,no-resolve
+DEST-PORT,22
+DEST-PORT,65333
 
 # >> 服务器IP 地址
 IP-CIDR,74.82.194.30/32,DIRECT,no-resolve
