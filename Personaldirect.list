@@ -3,7 +3,7 @@ DOMAIN-SUFFIX,writingpad.xyz
 
 # >> Tailscale
 DOMAIN-SUFFIX,ts.net
-IP-CIDR,100.64.0.0/10
+IP-CIDR,100.64.0.0/10,no-resolve
 DST-PORT,22
 DST-PORT,65333
 
