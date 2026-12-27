@@ -24,6 +24,10 @@ DOMAIN-SUFFIX,speakly.ai
 DOMAIN-SUFFIX,gensparkspace.com
 DOMAIN-SUFFIX,gensparksite.com
 
+# >> Grok
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,cursor.sh
+
 # >> Groq
 DOMAIN-SUFFIX,groq.com,pre-matching,extended-matching
 DOMAIN-SUFFIX,groq.io
