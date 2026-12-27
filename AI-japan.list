@@ -27,6 +27,7 @@ DOMAIN-SUFFIX,gensparksite.com
 # >> Grok
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,x.ai
 
 # >> Groq
 DOMAIN-SUFFIX,groq.com,pre-matching,extended-matching
