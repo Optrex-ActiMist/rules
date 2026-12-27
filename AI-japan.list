@@ -1,5 +1,19 @@
+# amazon 
+DOMAIN-SUFFIX,awswaf.com
+
 # >>cerebras AI 
 DOMAIN-SUFFIX,cerebras.ai
+
+# Devin
+DOMAIN-SUFFIX,codeium.com
+DOMAIN-SUFFIX,codeiumdata.com
+DOMAIN-SUFFIX,devin.ai
+DOMAIN-SUFFIX,windsurf.com
+DOMAIN-SUFFIX,agentclientprotocol.com
+
+# cua driver
+DOMAIN-SUFFIX,cua.ai
+DOMAIN-SUFFIX,sosecure.io
 
 # > GitHub Copilot
 DOMAIN-SUFFIX,githubcopilot.com
@@ -30,3 +44,4 @@ DOMAIN-SUFFIX,skywork.ai,pre-matching,extended-matching
 DOMAIN-SUFFIX,skyworkcdn.com
 
 # >> 其它
+
