@@ -14,7 +14,7 @@ IP-CIDR6,2403:300:a51::/48,PROXY,no-resolve
 IP-CIDR6,2a01:b740:a42::/48,PROXY,no-resolve
 
 
-Apple Map
-DOMAIN-SUFFIX,ls.apple.com,PROXY
-DOMAIN-SUFFIX,apple-mapkit.com,PROXY
-DOMAIN-SUFFIX,gs-loc-cn.apple.com,PROXY
+# > > Apple Map
+DOMAIN-SUFFIX,ls.apple.com
+DOMAIN-SUFFIX,apple-mapkit.com
+DOMAIN-SUFFIX,gs-loc-cn.apple.com
